@@ -1,0 +1,47 @@
+{
+  "training": 3000,
+  "validation": 823,
+  "records": [
+    {
+      "arms": [
+        "raw"
+      ],
+      "correct": 814,
+      "support_vectors": 1045
+    },
+    {
+      "arms": [
+        "rotated"
+      ],
+      "correct": 814,
+      "support_vectors": 1938
+    },
+    {
+      "arms": [
+        "shifted"
+      ],
+      "correct": 817,
+      "support_vectors": 2897
+    },
+    {
+      "arms": [
+        "rotated",
+        "shifted"
+      ],
+      "correct": 816,
+      "support_vectors": 4835
+    },
+    {
+      "arms": [
+        "raw",
+        "rotated",
+        "shifted"
+      ],
+      "correct": 817,
+      "support_vectors": 5880
+    }
+  ],
+  "selected": [
+    "shifted"
+  ]
+}
