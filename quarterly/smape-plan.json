@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "metric": "Quarterly sMAPE vs Theta",
+  "direction": "lower",
+  "minimum": "0",
+  "rows": 24000,
+  "population_sha256": "ac140cca635a242c55cbe5e6675b45b506c2a55e4976b173f9cd70b614efc711"
+}

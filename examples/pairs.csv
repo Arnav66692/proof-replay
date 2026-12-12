@@ -1,0 +1,5 @@
+id,group,baseline,candidate
+a,north,12,1
+b,south,4,6
+c,west,3,5
+d,east,5,6

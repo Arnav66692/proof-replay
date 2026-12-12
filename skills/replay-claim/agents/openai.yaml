@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replay a benchmark claim"
+  short_description: "Check a reported gain against paired evidence"
+  default_prompt: "Use $replay-claim to reproduce this benchmark comparison and identify the smallest case that changes the conclusion."

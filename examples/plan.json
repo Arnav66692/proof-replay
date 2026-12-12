@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "metric": "MAE",
+  "direction": "lower",
+  "minimum": "0",
+  "rows": 4,
+  "population_sha256": "29d06936d1cfe54489c8f6a5225421c37a302f7ccd6e36098529a1bc4a347288"
+}
