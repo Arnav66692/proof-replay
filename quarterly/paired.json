@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "metric": "Quarterly sMAPE vs Theta",
+  "direction": "lower",
+  "minimum": "0",
+  "rows": 24000,
+  "population_sha256": "ac140cca635a242c55cbe5e6675b45b506c2a55e4976b173f9cd70b614efc711",
+  "groups": 24000,
+  "baseline": 10.311003399183004,
+  "candidate": 9.777297305893843,
+  "gain": 0.5337060932891623,
+  "wins": 14779,
+  "ties": 0,
+  "losses": 9221,
+  "gain_interval_95": [
+    0.48354427586446186,
+    0.585279418393351
+  ],
+  "bootstrap_draws": 2000,
+  "seed": 412,
+  "single_group_reversals": 0,
+  "verdict": "supported",
+  "plan_sha256": "414b8994f4ecf869897c4e5d04a633accfce193b59687821de9e0ae5cf9b68cc",
+  "pairs_sha256": "ed2fdd533c4ab6d167fc34eb2acbf3b07785593183ef0e2cc30239a22740afda"
+}

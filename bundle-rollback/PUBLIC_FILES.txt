@@ -1,0 +1,11 @@
+.gitignore
+PLAN.md
+PUBLIC_FILES.txt
+README.md
+STATUS.md
+benchmark.py
+bundle.py
+digits.py
+reader.mjs
+results.json
+test_bundle.py

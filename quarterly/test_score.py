@@ -55,6 +55,15 @@ class FileTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             score.read_values(self.write(header, row), "archive", ("Q1",))
 
+    def test_alternate_archive_header(self):
+        header = ["id", *(f"X{i}" for i in range(1, 49))]
+        row = ["Q1", *range(8), *["NA"] * 40]
+        x = score.read_values(self.write(header, row), "archive", ("Q1",))
+        np.testing.assert_array_equal(x, [range(8)])
+        header[4] = "F4"
+        with self.assertRaises(ValueError):
+            score.read_values(self.write(header, row), "archive", ("Q1",))
+
     def test_metadata(self):
         header = ["M4id", "category", "Frequency", "Horizon", "SP"]
         row = ["Q1", "Finance", 4, 8, "Quarterly"]

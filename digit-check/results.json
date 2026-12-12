@@ -1,0 +1,19 @@
+{
+  "n": 1797,
+  "nearest_correct": 1761,
+  "candidate_correct": 1781,
+  "nearest_accuracy": 0.9799666110183639,
+  "candidate_accuracy": 0.9910962715637173,
+  "fixed": 26,
+  "regressed": 6,
+  "both_correct": 1755,
+  "both_wrong": 10,
+  "mcnemar_exploratory_p": 0.0005350527353584766,
+  "beats_published_and_rerun": true,
+  "arms": [
+    "shifted"
+  ],
+  "training_rows": 3823,
+  "tied_neighbors": 11,
+  "conflicting_neighbor_labels": 0
+}

@@ -1,0 +1,13 @@
+# Only source, documentation and aggregate results belong in this directory.
+*
+!.gitignore
+!PUBLIC_FILES.txt
+!PLAN.md
+!README.md
+!STATUS.md
+!benchmark.py
+!bundle.py
+!digits.py
+!reader.mjs
+!test_bundle.py
+!results.json

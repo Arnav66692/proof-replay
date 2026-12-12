@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/PLAN.md
+!/PUBLIC_FILES.txt
+!/README.md
+!/STATUS.md
+!/audit.py
+!/benchmark.py
+!/evidence.json
+!/examples/
+!/examples/clean.csv
+!/examples/denied.csv
+!/examples/sources.csv
+!/panel.py
+!/test_audit.py
+!/test_benchmark.py

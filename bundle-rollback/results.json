@@ -1,0 +1,157 @@
+{
+  "archive_sha256": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+  "component_sha256": [
+    "0bb96f6975627a0dff180480efc9f7f96109d1381ac5e229eae7f3226d0bd478",
+    "d91193b9c4ee32cf6d3477a80392277e3e1539995e7d0f8e3271b5decd8b56ef",
+    "7986dd8b29a7e072e3f70ee415ba7fc8587f15b61833807f8d457edb949e53ef"
+  ],
+  "evaluation": {
+    "base": {
+      "approved": true,
+      "id": "optdigits-v1-base",
+      "metrics": {
+        "correct": 708,
+        "count": 765
+      },
+      "stack": "0ad083a779103a3e710b9c20492ea3e7aa10f1410364f69cfe464a81ea2d2363"
+    },
+    "base+A+B": {
+      "approved": true,
+      "id": "optdigits-v1-base+A+B",
+      "metrics": {
+        "correct": 711,
+        "count": 765
+      },
+      "stack": "2f565ae99b2dc4e7a771a4ed9df8e9c5767ebe4605e938e0a76aeea737daca29"
+    }
+  },
+  "failures": [],
+  "fit_rows": 3058,
+  "protocol": 1,
+  "python_node_state_row_pairs_checked": 7188,
+  "restart": {
+    "bundle": {
+      "approved": 9,
+      "incomplete_interruptions": 0,
+      "interrupted": 9,
+      "target_after_retry": 9,
+      "unapproved": 0,
+      "unavailable": 0,
+      "unavailable_if_allowlisted": 0,
+      "visible": {
+        "install": {
+          "after": "base+A+B",
+          "before": "base",
+          "clean": "base+A+B",
+          "middle": "base"
+        },
+        "remove_A_first": {
+          "after": "base",
+          "before": "base+A+B",
+          "clean": "base",
+          "middle": "base+A+B"
+        },
+        "remove_B_first": {
+          "after": "base",
+          "before": "base+A+B",
+          "clean": "base",
+          "middle": "base+A+B"
+        }
+      }
+    },
+    "loose": {
+      "approved": 6,
+      "incomplete_interruptions": 0,
+      "interrupted": 9,
+      "target_after_retry": 9,
+      "unapproved": 3,
+      "unavailable": 0,
+      "unavailable_if_allowlisted": 3,
+      "visible": {
+        "install": {
+          "after": "base+A+B",
+          "before": "base",
+          "clean": "base+A+B",
+          "middle": "base+A"
+        },
+        "remove_A_first": {
+          "after": "base",
+          "before": "base+A+B",
+          "clean": "base",
+          "middle": "base+B"
+        },
+        "remove_B_first": {
+          "after": "base",
+          "before": "base+A+B",
+          "clean": "base",
+          "middle": "base+A"
+        }
+      }
+    }
+  },
+  "scores": {
+    "base": {
+      "accuracy": 0.914302,
+      "correct": 1643,
+      "predictions_sha256": "b0d11144e73ac32989d7d435b4c01bb7cf49c92bd752cff2249f820cc0137bbe",
+      "vs_base": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      },
+      "vs_full": {
+        "changed": 124,
+        "gained": 51,
+        "lost": 54
+      }
+    },
+    "base+A": {
+      "accuracy": 0.913745,
+      "correct": 1642,
+      "predictions_sha256": "a6c4cbd0323d5ed19fa971a95caf56de961a6e6e62bb1066fc6be2bfa7de0060",
+      "vs_base": {
+        "changed": 156,
+        "gained": 70,
+        "lost": 71
+      },
+      "vs_full": {
+        "changed": 143,
+        "gained": 59,
+        "lost": 63
+      }
+    },
+    "base+A+B": {
+      "accuracy": 0.915971,
+      "correct": 1646,
+      "predictions_sha256": "8b83cf618a8adbbfd02d8a65023809a0ec87626aa4420778eb3ed818bda1caee",
+      "vs_base": {
+        "changed": 124,
+        "gained": 54,
+        "lost": 51
+      },
+      "vs_full": {
+        "changed": 0,
+        "gained": 0,
+        "lost": 0
+      }
+    },
+    "base+B": {
+      "accuracy": 0.814135,
+      "correct": 1463,
+      "predictions_sha256": "2e1b917555af14c1f53122b91c3016780d2081309600b5e9d380da7fb770b854",
+      "vs_base": {
+        "changed": 266,
+        "gained": 29,
+        "lost": 209
+      },
+      "vs_full": {
+        "changed": 249,
+        "gained": 14,
+        "lost": 197
+      }
+    }
+  },
+  "test_rows": 1797,
+  "test_sha256": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8",
+  "train_sha256": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd"
+}

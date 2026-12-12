@@ -1,0 +1,278 @@
+{
+  "clean": {
+    "keys_sha256": "c1629b8d4081c66950afabd1436753bc805dbc33b889b1fcad42980f28e04618",
+    "n": 1224,
+    "per_series": {
+      "BOVESPA": {
+        "ewma94": {
+          "mae": 1.2104989603,
+          "n": 136,
+          "rmse": 1.7174975909
+        },
+        "mean22": {
+          "mae": 1.1977463494,
+          "n": 136,
+          "rmse": 1.7299692299
+        },
+        "persistence": {
+          "mae": 1.6408418386,
+          "n": 136,
+          "rmse": 2.513032675
+        }
+      },
+      "DAX": {
+        "ewma94": {
+          "mae": 0.9115089415,
+          "n": 136,
+          "rmse": 1.2742351952
+        },
+        "mean22": {
+          "mae": 0.9033930658,
+          "n": 136,
+          "rmse": 1.2858150519
+        },
+        "persistence": {
+          "mae": 1.0816856537,
+          "n": 136,
+          "rmse": 1.8173996571
+        }
+      },
+      "EM": {
+        "ewma94": {
+          "mae": 0.4633063475,
+          "n": 136,
+          "rmse": 0.7042240398
+        },
+        "mean22": {
+          "mae": 0.4546918862,
+          "n": 136,
+          "rmse": 0.703891804
+        },
+        "persistence": {
+          "mae": 0.5491326256,
+          "n": 136,
+          "rmse": 0.9596810574
+        }
+      },
+      "EU": {
+        "ewma94": {
+          "mae": 0.892611197,
+          "n": 136,
+          "rmse": 1.2729931851
+        },
+        "mean22": {
+          "mae": 0.8780750106,
+          "n": 136,
+          "rmse": 1.2814357603
+        },
+        "persistence": {
+          "mae": 1.0117604946,
+          "n": 136,
+          "rmse": 1.7894649364
+        }
+      },
+      "FTSE": {
+        "ewma94": {
+          "mae": 1.0101950948,
+          "n": 136,
+          "rmse": 1.3994414608
+        },
+        "mean22": {
+          "mae": 0.9932958161,
+          "n": 136,
+          "rmse": 1.4086029813
+        },
+        "persistence": {
+          "mae": 1.1242530802,
+          "n": 136,
+          "rmse": 1.9420369067
+        }
+      },
+      "ISE_TL": {
+        "ewma94": {
+          "mae": 1.5173467339,
+          "n": 136,
+          "rmse": 2.2797895786
+        },
+        "mean22": {
+          "mae": 1.5143989678,
+          "n": 136,
+          "rmse": 2.2857940517
+        },
+        "persistence": {
+          "mae": 1.9462501616,
+          "n": 136,
+          "rmse": 3.1518406835
+        }
+      },
+      "ISE_USD": {
+        "ewma94": {
+          "mae": 2.5036405278,
+          "n": 136,
+          "rmse": 3.8630511066
+        },
+        "mean22": {
+          "mae": 2.4784047178,
+          "n": 136,
+          "rmse": 3.8557826429
+        },
+        "persistence": {
+          "mae": 3.3074516078,
+          "n": 136,
+          "rmse": 5.5076915559
+        }
+      },
+      "NIKKEI": {
+        "ewma94": {
+          "mae": 1.3911641152,
+          "n": 136,
+          "rmse": 1.8587210961
+        },
+        "mean22": {
+          "mae": 1.3778217455,
+          "n": 136,
+          "rmse": 1.8749221141
+        },
+        "persistence": {
+          "mae": 1.7733911859,
+          "n": 136,
+          "rmse": 2.7004406784
+        }
+      },
+      "SP": {
+        "ewma94": {
+          "mae": 0.9388128084,
+          "n": 136,
+          "rmse": 1.4021497811
+        },
+        "mean22": {
+          "mae": 0.9159013918,
+          "n": 136,
+          "rmse": 1.4020593489
+        },
+        "persistence": {
+          "mae": 1.059879217,
+          "n": 136,
+          "rmse": 1.9400910569
+        }
+      }
+    },
+    "pooled": {
+      "ewma94": {
+        "mae": 1.2043427474,
+        "n": 1224,
+        "rmse": 1.9490688761
+      },
+      "mean22": {
+        "mae": 1.1904143279,
+        "n": 1224,
+        "rmse": 1.9533684613
+      },
+      "persistence": {
+        "mae": 1.4994050961,
+        "n": 1224,
+        "rmse": 2.7656233718
+      }
+    }
+  },
+  "data_sha256": "a01d8921bd9bfa7bed330f2058279e7d587bb795007b612dc29dfea9905c2853",
+  "exploratory_selection": {
+    "available_history_ewma94": {
+      "mae": 1.2018399971,
+      "n": 1224,
+      "rmse": 1.9471474437
+    },
+    "lower_rmse_after": "ewma94",
+    "lower_rmse_before": "mean22"
+  },
+  "protocol": 1,
+  "seeded": {
+    "mean22": {
+      "corrected": {
+        "mae": 1.1885987558,
+        "n": 1224,
+        "rmse": 1.952810443
+      },
+      "excluded": 0,
+      "first_reason_counts": {
+        "future": 126,
+        "late": 126,
+        "revision": 117
+      },
+      "flagged": 369,
+      "forecasts": 1224,
+      "matched": 1224,
+      "original": {
+        "mae": 1.1843584629,
+        "n": 1224,
+        "rmse": 1.9466889551
+      },
+      "review_changes": 0,
+      "status": "DENY"
+    },
+    "persistence": {
+      "corrected": {
+        "mae": 1.4743793278,
+        "n": 1224,
+        "rmse": 2.6974021729
+      },
+      "excluded": 0,
+      "first_reason_counts": {
+        "future": 126,
+        "late": 126,
+        "revision": 117
+      },
+      "flagged": 369,
+      "forecasts": 1224,
+      "matched": 1224,
+      "original": {
+        "mae": 1.3403518229,
+        "n": 1224,
+        "rmse": 2.6395166608
+      },
+      "review_changes": 71,
+      "status": "DENY"
+    }
+  },
+  "series": 9,
+  "source": "https://archive.ics.uci.edu/static/public/247/data.csv",
+  "verification": {
+    "clean-mean22": {
+      "diagnosis_disagreements": 0,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "keys_sha256": "c1629b8d4081c66950afabd1436753bc805dbc33b889b1fcad42980f28e04618",
+      "labels_checked": 1224,
+      "row_id_disagreements": 0,
+      "source_ids_checked": 26928
+    },
+    "clean-persistence": {
+      "diagnosis_disagreements": 0,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "keys_sha256": "c1629b8d4081c66950afabd1436753bc805dbc33b889b1fcad42980f28e04618",
+      "labels_checked": 1224,
+      "row_id_disagreements": 0,
+      "source_ids_checked": 1224
+    },
+    "seeded-mean22": {
+      "diagnosis_disagreements": 0,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "keys_sha256": "c1629b8d4081c66950afabd1436753bc805dbc33b889b1fcad42980f28e04618",
+      "labels_checked": 1224,
+      "row_id_disagreements": 0,
+      "source_ids_checked": 26928
+    },
+    "seeded-persistence": {
+      "diagnosis_disagreements": 0,
+      "false_accepts": 0,
+      "false_rejects": 0,
+      "keys_sha256": "c1629b8d4081c66950afabd1436753bc805dbc33b889b1fcad42980f28e04618",
+      "labels_checked": 1224,
+      "row_id_disagreements": 0,
+      "source_ids_checked": 1224
+    }
+  },
+  "warmup_dates": 400
+}

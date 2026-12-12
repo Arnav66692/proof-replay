@@ -50,7 +50,8 @@ def read_values(path, kind, ids=IDS):
         if kind == "candidate":
             expected = ["id", *(f"h{i}" for i in range(1, HORIZON + 1))]
         elif kind == "archive":
-            expected = ["id", *(f"F{i}" for i in range(1, 49))]
+            prefix = "X" if header[1:2] == ["X1"] else "F"
+            expected = ["id", *(f"{prefix}{i}" for i in range(1, 49))]
         elif kind in ("train", "test"):
             expected = [f"V{i}" for i in range(1, len(header) + 1)]
         else:

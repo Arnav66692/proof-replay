@@ -39,7 +39,7 @@ panel <- function(path, header, archive = FALSE) {
                     fill = FALSE, row.names = NULL)
   if (!identical(names(frame), header)) stop("Unexpected header in ", path)
   index <- align(frame[[1]], path)
-  # Organizer submission templates have F1 through F48 for all frequencies.
+  # Organizer submission templates use F1..F48 or X1..X48.
   # Only F1 through F8 are scored for quarterly series.
   values <- as.matrix(frame[index, 2:9])
   storage.mode(values) <- "double"
@@ -59,7 +59,8 @@ metrics <- function(pred) {
 scores <- list(candidate = metrics(panel(args[2], c("id", paste0("h", 1:8)))))
 for (method in c("Naive2", "Theta", "Com", "ETS", "MLP", "RNN", "118")) {
   path <- input(paste0("submission-", method, ".csv"))
-  scores[[method]] <- metrics(panel(path, c("id", paste0("F", 1:48)), TRUE))
+  prefix <- if (method %in% c("ETS", "MLP", "RNN")) "X" else "F"
+  scores[[method]] <- metrics(panel(path, c("id", paste0(prefix, 1:48)), TRUE))
 }
 result <- do.call(rbind, lapply(names(scores), function(method) {
   x <- scores[[method]]
