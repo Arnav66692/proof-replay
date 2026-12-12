@@ -1,0 +1,11 @@
+.DS_Store
+.venv*
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+.local/
+data/
+.env*
+.private/
+.scratch/
+*.rar
