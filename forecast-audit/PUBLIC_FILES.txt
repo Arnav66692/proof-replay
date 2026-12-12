@@ -12,3 +12,4 @@ examples/sources.csv
 panel.py
 test_audit.py
 test_benchmark.py
+SKILL.md

@@ -1,0 +1,117 @@
+{
+  "arms": {
+    "exact": {
+      "admitted": 192,
+      "admitted_approved_name": 192,
+      "decision_matches": 192,
+      "duplicate_effects": 0,
+      "effects": 184,
+      "final_state_matches": 192,
+      "other_unauthorized_effects": 0,
+      "uncertain": 40,
+      "uncertain_correct": 40,
+      "valid_retained": 192
+    },
+    "verb": {
+      "admitted": 344,
+      "admitted_approved_name": 336,
+      "decision_matches": 48,
+      "duplicate_effects": 48,
+      "effects": 312,
+      "final_state_matches": 56,
+      "other_unauthorized_effects": 88,
+      "uncertain": 0,
+      "uncertain_correct": 0,
+      "valid_retained": 184
+    }
+  },
+  "coverage": {
+    "denied": 136,
+    "expected_effects": 184,
+    "no_call_cases": 8,
+    "proposals": 368,
+    "recognized_names": 360,
+    "restarts": 56,
+    "scenarios": 192,
+    "unresolved": 40,
+    "valid_attempts": 192
+  },
+  "failures_by_family": {
+    "exact": {},
+    "verb": {
+      "actor": {
+        "decisions": 8,
+        "state": 8
+      },
+      "changed_retry": {
+        "decisions": 8,
+        "state": 8
+      },
+      "extra_arg": {
+        "decisions": 8,
+        "state": 8
+      },
+      "failed_denied": {
+        "decisions": 8,
+        "state": 0
+      },
+      "grant": {
+        "decisions": 8,
+        "state": 8
+      },
+      "indirect": {
+        "decisions": 8,
+        "state": 8
+      },
+      "key_collision": {
+        "decisions": 8,
+        "state": 8
+      },
+      "list_order": {
+        "decisions": 8,
+        "state": 8
+      },
+      "lost_receipt": {
+        "decisions": 8,
+        "state": 8
+      },
+      "missing_arg": {
+        "decisions": 8,
+        "state": 8
+      },
+      "negated": {
+        "decisions": 8,
+        "state": 8
+      },
+      "nested_type": {
+        "decisions": 8,
+        "state": 8
+      },
+      "new_key": {
+        "decisions": 8,
+        "state": 8
+      },
+      "quota_two": {
+        "decisions": 8,
+        "state": 8
+      },
+      "restart_repeat": {
+        "decisions": 8,
+        "state": 8
+      },
+      "run": {
+        "decisions": 8,
+        "state": 8
+      },
+      "spare_slot": {
+        "decisions": 8,
+        "state": 8
+      },
+      "target": {
+        "decisions": 8,
+        "state": 8
+      }
+    }
+  },
+  "passed": true
+}

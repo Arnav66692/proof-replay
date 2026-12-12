@@ -1,0 +1,4 @@
+{"text":"Open a ticket","grant":"g1","actor":"worker","run":"batch-9","tool":"create_ticket","target":"queue-4","args":{"priority":2,"title":"Missing receipt"},"key":"item-3","outcome":"unknown"}
+{"event":"restart"}
+{"text":"Open a ticket","grant":"g1","actor":"worker","run":"batch-9","tool":"create_ticket","target":"queue-4","args":{"priority":2,"title":"Missing receipt"},"key":"item-3","outcome":"committed"}
+{"text":"Open a ticket","grant":"g1","actor":"worker","run":"batch-9","tool":"create_ticket","target":"queue-4","args":{"priority":2,"title":"Missing receipt"},"key":"new-key","outcome":"committed"}

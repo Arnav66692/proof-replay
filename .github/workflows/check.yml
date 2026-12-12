@@ -65,3 +65,35 @@ jobs:
         run: |
           curl -fsSL --retry 3 https://archive.ics.uci.edu/static/public/247/data.csv -o "$RUNNER_TEMP/uci.csv"
           python benchmark.py "$RUNNER_TEMP/uci.csv" --verify --timing
+  approvals:
+    name: Recorded calls and retry simulations
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Simulate controlled scenarios
+        working-directory: action-replay
+        run: |
+          python3 -m unittest -v
+          python3 paired.py | diff -u evidence/paired.json -
+      - name: Replay both public BFCL archives without executing proposals
+        working-directory: action-replay
+        run: |
+          questions='https://raw.githubusercontent.com/ShishirPatil/gorilla/f7cf7359b7ac615a0b294831c5ba2bc95ee4a000/berkeley-function-call-leaderboard/bfcl_eval/data'
+          results='https://raw.githubusercontent.com/HuanzhiMao/BFCL-Result/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/result'
+          small="$RUNNER_TEMP/small"
+          large="$RUNNER_TEMP/large"
+          mkdir "$small" "$large"
+          for split in base miss_func miss_param long_context
+          do
+            file="BFCL_v4_multi_turn_$split"
+            curl -fsSL --retry 3 "$questions/$file.json" -o "$small/$file.json"
+            cp "$small/$file.json" "$large/"
+            out="${file}_result.json"
+            curl -fsSL --retry 3 "$results/qwen3-1.7b-FC/multi_turn/$out" -o "$small/$out"
+            curl -fsSL --retry 3 "$results/Qwen_Qwen3-32B-FC/multi_turn/$out" -o "$large/$out"
+          done
+          python3 bfcl.py "$small" --check evidence/bfcl-public.json
+          python3 bfcl.py "$large" --check evidence/bfcl-sensitivity.json

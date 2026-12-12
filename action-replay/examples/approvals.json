@@ -1,0 +1,1 @@
+{"grants":[{"grant":"g1","actor":"worker","run":"batch-9","tool":"create_ticket","target":"queue-4","args":{"title":"Missing receipt","priority":2},"limit":1}]}
