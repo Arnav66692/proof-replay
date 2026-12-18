@@ -48,4 +48,4 @@ The [skill](skills/replay-claim/SKILL.md) explains the strict thresholds, limita
 
 ## Independent verification
 
-AI assisted implementation, testing and documentation. Dataset sources, terms and scope are recorded in each experiment plan. Hosted checks are builder-run reproductions. To document an independent rerun, use the [report template](.github/ISSUE_TEMPLATE/reproduction.md) with a public or synthetic example. Keep private inputs local.
+Dataset sources, terms and scope are recorded in each experiment plan. Hosted checks are builder-run reproductions. To document an independent rerun, use the [report template](.github/ISSUE_TEMPLATE/reproduction.md) with a public or synthetic example. Keep private inputs local.
